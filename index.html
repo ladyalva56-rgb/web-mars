@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MARS · Alerta Temprana de Deserción</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== Encabezado y menú ===== -->
+  <header class="encabezado">
+    <div class="contenedor encabezado-fila">
+      <a href="#inicio" class="marca">MARS</a>
+
+      <button class="menu-boton" id="menu-boton" aria-expanded="false" aria-controls="menu">
+        Menú
+      </button>
+
+      <nav class="menu" id="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#simulador" class="menu-destacado">Pruebe el modelo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Portada ===== -->
+    <section id="inicio" class="portada">
+      <div class="contenedor">
+        <h1>Detectamos el riesgo de deserción estudiantil a tiempo</h1>
+        <p>
+          Un modelo de machine learning estima el riesgo de abandono al inicio del ciclo.
+          Los casos en riesgo reciben tutoría preventiva.
+        </p>
+        <a href="#simulador" class="boton">Pruebe el modelo</a>
+      </div>
+    </section>
+
+    <!-- ===== Servicios ===== -->
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <h2>Servicios</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>Evaluación rápida</h3>
+            <p>El coordinador ingresa los datos de matrícula y obtiene el nivel de riesgo al instante.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Acompañamiento humano</h3>
+            <p>Los estudiantes con riesgo alto pasan a tutoría personalizada con bienestar estudiantil.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Datos iniciales</h3>
+            <p>Solo se piden los datos disponibles al momento de la matrícula, sin esperar al final del ciclo.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Cómo funciona ===== -->
+    <section id="como-funciona" class="seccion seccion-alterna">
+      <div class="contenedor">
+        <h2>Cómo funciona</h2>
+        <div class="pasos">
+          <div class="paso">
+            <span class="paso-numero">1</span>
+            <h3>Ingrese los datos</h3>
+            <p>Complete el estado de matrícula, beca, notas de ingreso y edad del estudiante.</p>
+          </div>
+          <div class="paso">
+            <span class="paso-numero">2</span>
+            <h3>El modelo estima</h3>
+            <p>Un árbol de decisión entrenado con 4 424 casos históricos calcula la probabilidad de abandono.</p>
+          </div>
+          <div class="paso">
+            <span class="paso-numero">3</span>
+            <h3>El tutor decide</h3>
+            <p>El equipo académico asigna seguimiento preventivo a quienes superan el umbral.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Simulador ===== -->
+    <section id="simulador" class="seccion">
+      <div class="contenedor">
+        <h2>Evalúe un estudiante</h2>
+        <p class="seccion-intro">Complete el formulario: el resultado aparece al instante.</p>
+
+        <iframe
+          src="https://streamlit.app"
+          title="Simulador de deserción estudiantil MARS"
+          width="100%"
+          height="760"
+          style="border: 0; border-radius: 12px;"
+          loading="lazy">
+        </iframe>
+
+        <p class="aviso-reposo">
+          Si el recuadro indica que la aplicación está en reposo,
+          <a id="abrir-app" href="https://streamlit.app"
+             target="_blank" rel="noopener">ábrala en una pestaña nueva</a>,
+          pulse el botón para activarla y regrese a esta página.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Pie de página ===== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© <span id="anio"></span> MARS · Laboratorio Digital II, UPC</p>
+      <p class="pie-nota">Modelo de apoyo preventivo con datos públicos. La decisión final la toma un coordinador académico.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
